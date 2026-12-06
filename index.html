@@ -452,11 +452,13 @@ footer p {
 
         <!-- เมนูเว็บไซต์ -->
         <nav>
-            <a href="index.html">หน้าแรก</a>
-            <a href="product.html">สินค้า</a>
-            <a href="faq.html">FAQ</a>
-            <a href="about.html">เกี่ยวกับเรา</a>
-            <a href="contact.html">ติดต่อ</a>
+              <ul>
+                        <li><a href="https://vandaoa.github.io/Vanda-oa/">หน้าแรก</a></li>
+                        <li><a href="https://vandaoa.github.io/vanda-oa.A12/">สินค้า</a></li>
+                        <li><a href="https://vandaoa.github.io/vanda-oa.A9/">FAQ</a></li>
+                        <li><a href="https://vandaoa.github.io/vanda-oa.A10/">เกี่ยวกับเรา</a></li>
+                        <li><a href="https://vandaoa.github.io/vanda-oa.A11/">ติดต่อ</a></li>
+            </ul>
         </nav>
 
     </div>
@@ -752,7 +754,23 @@ footer p {
 <!-- =========================
      JAVASCRIPT
 ========================= -->
-
+<script>
+      document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.product-card').forEach(card => {
+          card.style.cursor = 'pointer';
+          card.addEventListener('click', () => {
+            window.location.href = 'https://vandaoa.github.io/vanda-oa.A11/'; // ใส่ชื่อไฟล์หรือ URL หน้าติดต่อตรงนี้
+          });
+        });
+        const logo = document.querySelector('.logo-container'); // หรือเปลี่ยนเป็นคลาสรูปโลโก้ของคุณ เช่น .logo
+        if (logo) {
+          logo.style.cursor = 'pointer';
+          logo.addEventListener('click', () => {
+            window.location.href = 'https://vandaoa.github.io/Vanda-oa/'; // ลิงก์ไปหน้าแรก (ใส่ชื่อไฟล์หน้าหลักของคุณ)
+          });
+        }
+      });
+    </script>
 
 
 </body>
